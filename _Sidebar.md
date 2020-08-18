@@ -1,2 +1,1 @@
-This is a sidebar
-This is another item
+This is a sidebar\nThis is another item
