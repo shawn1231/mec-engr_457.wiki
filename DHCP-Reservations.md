@@ -1,0 +1,9 @@
+# Wireless Access for RaspberryPi-based Devices
+
+At an older iteration of this class, full-featured RaspberryPi operating systems which included Graphical User Interfaces (GUI) were used. In this configuration, devices were accessed by plugging in peripherals (keyboard, monitor, and mouse) or were connected over Ethernet for a local remote connection. Since the goal of the class is to make the devices fly, this paradigm, while convenient for usability was very inconvenient once the free-flight phase of the class began.
+
+Thus an effort was launched in order to make the devices accessible over a wireless connection. This required fixing some shortcomings with the on-board WiFi on the RaspberryPi 3 in addition to removing the GUI in order to lower the required bandwidth for a remote connection. Even with the hard-wired Ethernet connection paradigm, ip address configurations were problematic. Individual devices plugged into individual hosts were assigned IP addresses that were static until they sometimes changed. This causes confusion and hassle for the instructors in making sure the devices could be accessed by students.
+
+In order to relieve the stress of IP address assignment, including avoiding the hassle of configuring static IP addresses on each individual device, DHCP is used on the router for the class. This is convenient because new devices are automatically allowed to connect and the address assignment and conflict management is handled automatically. However, DHCP does not necessarily provide a consistent address for a given device over time.
+
+In order to overcome this shortcoming, a manual DHCP reservation table is creating on the router which ties the hardware (MAC) address for each device to a sequential IP address which remains consistent so long as the RaspberryPi hardware does not need to be changes out (this changes the MAC address and requires a slight reconfiguration of the DHCP table).
