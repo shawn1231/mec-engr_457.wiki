@@ -61,27 +61,3 @@ The current session is easily killed by typing the following command:
 `tmux  kill-session`
 
 There are also commands which can be run from the console (not inside a tmux session) to kill a specific session without first attaching to that section.  If you need to use these commands Google is your friend.
-
-Copying Input files to the Quad
-Input files for the quad should be text files saved in csv format with the title:
-
-`prescribed_input.csv`
-
-The files should be two columns (with no text headers) with the left column representing the steering command and the right command representing the throttle command.  The files can be a maximum of 3000 lines long (representing 30 seconds of input at a 100Hz sampling rate).  Files may be shorter than the maximum of 3000 lines.  Files longer than 3000 lines will be truncated.  A diagram of what a file might look like in Excel is given below
-
-**TABLE 1**
-
-Large magnitude input signals are clamped down in a saturation block inside the code.  If you pass a command that is too large, the code will apply the maximum command in the intended direction but it will not apply the command input magnitude.  The actual input to the steering servos and ESC will be logged in the file.  If you send a command that is too large your actual input will not match your designed input.
-Maximum and minimum values for inputs commands are given below.
-
-**TABLE 2**
-
-## Running the Code on the RC Truck
-
-After opening a secure shell and navigating to the NewCodeTruck directory, the code can be run by typing:
-
-`sudo ./NewCode -d <log file suffix>`
-
-The “-d” flag causes the code to apply a suffix to the log file.  You should use something which makes your log files easy to identify (such as your name).  Do not use any special characters or spaces in the log file suffix.
-
-Once the code is started, a new log file will be created each time the kill-switch is turned off.
