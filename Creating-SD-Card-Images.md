@@ -14,13 +14,13 @@ The easiest way to configure many host names quickly is to edit the hostname in 
 * Change the host name of the device by editing the host name in two text files. These files are not on the BOOT partition but on the other partition.
 * These files require administrator privileges in order to edit them
 * You must be careful not to use absolute paths (start with `/`) here otherwise you will edit the host name of the local machine rather than editing the host name on the SD card
-* * From within the file browser, navigate to the correct partition on the SD card
-* * Right click in open space and select "open in terminal"
-* * Edit the file at `etc/hosts` by typing `sudo nano etc/hostname` (using an extra leading slash here will lead to editing the incorrect file, as the leading slash makes the file path absolute and thus refers to this location on the local machine)
-* * Change the host name in the file and exit with `ctrl + z` followed by `y` to confirm and `enter` to accept the filename.
-* * Edit the file at `etc/hostname` by typing `sudo nano etc/hosts`
-* * Find the line (usually at the end of the file) which looks like the following `127.0.1.1    <whatever your original host name is>` and swap out the original host name for the host name you have chosen to assign
-* * Exit and save changes by entering `ctrl + x` followed by `y` then `enter`
+  * From within the file browser, navigate to the correct partition on the SD card
+  * Right click in open space and select "open in terminal"
+  * Edit the file at `etc/hosts` by typing `sudo nano etc/hostname` (using an extra leading slash here will lead to editing the incorrect file, as the leading slash makes the file path absolute and thus refers to this location on the local machine)
+  * Change the host name in the file and exit with `ctrl + z` followed by `y` to confirm and `enter` to accept the filename.
+  * Edit the file at `etc/hostname` by typing `sudo nano etc/hosts`
+  * Find the line (usually at the end of the file) which looks like the following `127.0.1.1    <whatever your original host name is>` and swap out the original host name for the host name you have chosen to assign
+  * Exit and save changes by entering `ctrl + x` followed by `y` then `enter`
 * You can now close the terminal, and unmount the SD card. If you do not exit the terminal you may get an error message indicating that the card cannot be removed because it is currently being used.
 
 Two popular Windows tools are linked below. Further information on these tools will not be provided here. These tools can be used on Windows machines which is convenient but often present the slowest and least useful method for creating and burning disk images.
