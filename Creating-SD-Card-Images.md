@@ -17,7 +17,7 @@ The easiest way to configure many host names quickly is to edit the hostname in 
   * From within the file browser, navigate to the correct partition on the SD card
   * Right click in open space and select "open in terminal"
   * Edit the file at `etc/hosts` by typing `sudo nano etc/hostname` (using an extra leading slash here will lead to editing the incorrect file, as the leading slash makes the file path absolute and thus refers to this location on the local machine)
-  * Change the host name in the file and exit with `ctrl + z` followed by `y` to confirm and `enter` to accept the filename.
+  * Change the host name in the file and exit with `ctrl + x` followed by `y` to confirm and `enter` to accept the filename.
   * Edit the file at `etc/hostname` by typing `sudo nano etc/hosts`
   * Find the line (usually at the end of the file) which looks like the following `127.0.1.1    <whatever your original host name is>` and swap out the original host name for the host name you have chosen to assign
   * Exit and save changes by entering `ctrl + x` followed by `y` then `enter`
