@@ -21,17 +21,17 @@ The Pi can be accessed via secure shell (in this case an SSH emulator â€œPuTTYâ€
 
 `Password:  raspberry`
 
-Use the following command:Once you have opened the secure shell you need to navigate to the correct directory in order to do anything useful.  Use the following command to navigate to the NewCodeTruck folder:
+Use the following command:Once you have opened the secure shell you need to navigate to the correct directory in order to do anything useful.  Use the following command to navigate to the catkin_ws folder:
 
-`cd  Navio2/C++/Examples/NewCodeQuad`
+`cd  catkin_ws`
 
-Note that this is not the absolute path to the NewCodeTruck directory.  The full path to this directory will be needed when transferring files to and from the RC truck later.  The full path is given below.
+Note that this is not the absolute path to the catkin_ws directory.  The full path to this directory will be needed when transferring files to and from the Pi later.  The full path is given below.
 
-`Full Path:  /home/pi/Navio2/C++/Examples/NewCodeQuad`
+`Full Path:  /home/pi/catkin_ws`
 
-## Accessing RC Truck Through WinSCP
+## Accessing Pi Through WinSCP
 
-It is also possible to handle the file transfer through a utility like WinSCP instead of by directly manipulating terminal commands.  In order to do this you will need the IP address for the truck.  Note, there is no way to get a graphical remote session into the truck (like remote desktop).  Even if you are using WinSCP, you will still need to use a secure shell terminal in order to run commands on the truck.
+It is also possible to handle the file transfer through a utility like WinSCP instead of by directly manipulating terminal commands.  In order to do this you will need the IP address for the pi.  Note, there is no way to get a graphical remote session into the truck (like remote desktop).  Even if you are using WinSCP, you will still need to use a secure shell terminal in order to run commands on the pi.
 
 ## Terminal Multiplexer
 
