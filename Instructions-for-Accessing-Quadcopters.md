@@ -7,15 +7,15 @@ Access to the Raspberry Pi is achieved remotely through a wireless connection.  
 
 You will need to connect the remote computer (your laptop) to this network in order to gain access to the Pi.  Once connected to the network, the Pi is accessible by its host name (where the last number is the identification number of your quad):
 
-`Quadcopter Host Name:  autophat<x>`
+`Raspberry Pi Host Name:  autophat<x>`
 
 Or by its IP address (the last number of the IP address is the identification number of your quad. For Quad1, the IP address is 192.168.1.151):
 
-`Quadcopter IP Address:  192.168.1.15<x>`
+`Raspberry Pi IP Address:  192.168.1.15<x> or 192.168.1.16<x> for Pi's with ID greater than 9`
 
 ## Accessing Pi Through Secure Shell (Command Line)
 
-The Pi can be accessed via secure shell (in this case an SSH emulator “PuTTY” will be used from within Windows).  This will give you a terminal interface (not a GUI).  Enter your quadcopter IP address or hostname into the appropriate fields in PuTTY.  The username and password are given below:
+The Pi can be accessed via secure shell (in this case an SSH emulator “PuTTY” will be used from within Windows).  This will give you a terminal interface (not a GUI).  Enter your Raspberry Pi IP address or hostname into the appropriate fields in PuTTY.  The username and password are given below:
 
 `User:      pi`
 
@@ -35,7 +35,7 @@ It is also possible to handle the file transfer through a utility like WinSCP in
 
 ## Terminal Multiplexer
 
-Terminal sessions started through the wifi secure shell can die when the connection to the router is lost.  In order to be able to take the car outside and still run the code you must open a terminal multiplexer session.  Terminal multiplexer sessions are started by typing the following command into the console:
+Terminal sessions started through the wifi secure shell can die when the connection to the router is lost.  In order to be able to take the Pi outside and still run the code you must open a terminal multiplexer session.  Terminal multiplexer sessions are started by typing the following command into the console:
 
 `tmux` 
 
