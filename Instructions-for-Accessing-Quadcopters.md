@@ -1,21 +1,21 @@
 ## Common Instructions
-Access to the RC truck is achieved remotely through a wireless connection.  The wireless network is a private wireless network hosted in the Room 306 Lab that is not associated with the University wifi.  The ssid and password are given below:
+Access to the Raspberry Pi is achieved remotely through a wireless connection.  The wireless network is a private wireless network hosted in the Room 374 Lab that is not associated with the University wifi.  The ssid and password are given below:
 
-`SSID:  ME457_Command`
+`SSID:  ME457Command`
 
 `Password:  raspberry`
 
-You will need to connect the remote computer (your laptop) to this network in order to gain access to the RC truck.  Once connected to the network, the RC truck is accessible by its host name (where the last number is the identification number of your quad):
+You will need to connect the remote computer (your laptop) to this network in order to gain access to the Pi.  Once connected to the network, the Pi is accessible by its host name (where the last number is the identification number of your quad):
 
-`Quadcopter Host Name:  ME457_Quad<x>`
+`Quadcopter Host Name:  autophat<x>`
 
-Or by its IP address (the last number of the IP address is the identification number of your quad minus 1, for Quad1, the IP address is 192.168.1.160):
+Or by its IP address (the last number of the IP address is the identification number of your quad. For Quad1, the IP address is 192.168.1.151):
 
-`Quadcopter IP Address:  192.168.1.16<x>`
+`Quadcopter IP Address:  192.168.1.15<x>`
 
-## Accessing RC Truck Through Secure Shell (Command Line)
+## Accessing Pi Through Secure Shell (Command Line)
 
-The RC truck can be accessed via secure shell (in this case an SSH emulator “PuTTY” will be used from within Windows).  This will give you a terminal interface (not a GUI).  Enter your quadcopter IP address or hostname into the appropriate fields in PuTTY.  The username and password are given below:
+The Pi can be accessed via secure shell (in this case an SSH emulator “PuTTY” will be used from within Windows).  This will give you a terminal interface (not a GUI).  Enter your quadcopter IP address or hostname into the appropriate fields in PuTTY.  The username and password are given below:
 
 `User:      pi`
 
