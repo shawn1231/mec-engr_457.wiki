@@ -1,1 +1,0 @@
-Check the syllabus for your TA's email if you have questions not addressed in this Wiki.
