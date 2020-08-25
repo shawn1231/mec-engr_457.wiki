@@ -1,5 +1,3 @@
-# The Important Parts
-
 * Use the 3 cell batteries (3S).
 
 * Use batteries between 1800 - 2300 mAh.
