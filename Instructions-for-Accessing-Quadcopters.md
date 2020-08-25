@@ -9,7 +9,7 @@ You will need to connect the remote computer (your laptop) to this network in or
 
 `Raspberry Pi Host Name:  autophat<x>`
 
-Or by its IP address (the last number of the IP address is the identification number of your quad. For Quad1, the IP address is 192.168.1.151):
+Or by its IP address (the last number of the IP address is the identification number of your quad. For Quad 1, the IP address is 192.168.1.151, for Quad 10, the IP Address is 192.168.1.160):
 
 `Raspberry Pi IP Address:  192.168.1.15<x> or 192.168.1.16<x> for Pi's with ID greater than 9`
 
